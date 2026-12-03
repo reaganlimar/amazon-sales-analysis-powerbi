@@ -6,4 +6,4 @@ An exploratory analysis of Amazon product listings, examining pricing, discounts
 Pentaho and Microsoft PowerBI
 
 ## Team & Contribution
-Team of 6. My contributions: developed the PowerBI dashboard and contributed to writing the project report, including data analysis findings and insights
+Team of 6. My contributions: developed the PowerBI dashboard and contributed to writing the project report, including data analysis findings and insights. Additionally, I revised and refined the project report inside \documentation
